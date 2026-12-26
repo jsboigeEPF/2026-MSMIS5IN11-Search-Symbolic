@@ -53,7 +53,7 @@ Des infirmiers visitent des patients à domicile : certains soins exigent une co
 - **Extensions** : replanification quand un soin dure plus que prévu, préférences des patients, équité de charge entre soignants.
 - **Faisabilité** : instances synthétiques. **Différenciation** : les tournées de véhicules classiques (VRP) et les plannings infirmiers ont déjà été traités ; ici, le verrou est la **planification temporelle avec actions durées et dépendances**, pas l'affectation de postes. Plan B : CP-SAT seul avec intervalles optionnels.
 
-**CoursIA** : [Planners-8-Temporal](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/Planners/03-Advanced/Planners-8-Temporal.ipynb) · [Planners-11-Unified-Planning](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/Planners/04-NeuroSymbolic/Planners-11-Unified-Planning.ipynb) · [CSP-4-Scheduling](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part2-CSP/CSP-4-Scheduling.ipynb)
+**CoursIA** : [Planners-08-Temporal-Python](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/Planners/03-Advanced/Planners-08-Temporal-Python.ipynb) · [Planners-11-Unified-Planning-Python](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/Planners/04-NeuroSymbolic/Planners-11-Unified-Planning-Python.ipynb) · [CSP-04-Scheduling-Python](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part2-CSP/CSP-04-Scheduling-Python.ipynb)
 **Références** : Fox & Long, *PDDL2.1: An Extension to PDDL for Expressing Temporal Planning Domains*, JAIR, 2003 · Fikar & Hirsch, *Home health care routing and scheduling: A review*, Computers & OR, 2017.
 
 ### A2 — Robots de livraison de médicaments à l'hôpital : recherche multi-agents
@@ -65,7 +65,7 @@ Plusieurs robots livrent médicaments et prélèvements dans les couloirs d'un h
 - **Extensions** : livraisons urgentes prioritaires, tâches qui arrivent en continu (*lifelong MAPF*), ECBS sous-optimal borné.
 - **Faisabilité** : cartes du benchmark MAPF de Moving AI réutilisables. Plan B : planification priorisée seule, avec analyse de ses échecs.
 
-**CoursIA** : [Frontieres-03-MAPF-Guarantee-Audit](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part5-Frontieres/Frontieres-03-MAPF-Guarantee-Audit-Python.ipynb) · [Search-03-Informed](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part1-Foundations/Search-03-Informed.ipynb)
+**CoursIA** : [Frontieres-03-MAPF-Guarantee-Audit](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part5-Frontieres/Frontieres-03-MAPF-Guarantee-Audit-Python.ipynb) · [Search-03-Informed-Python](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part1-Foundations/Search-03-Informed-Python.ipynb)
 **Références** : Sharon et al., *Conflict-based search for optimal multi-agent pathfinding*, Artificial Intelligence, 2015 · [MAPF benchmarks (Moving AI)](https://movingai.com/benchmarks/mapf.html).
 
 ### A3 — Itinéraires accessibles en fauteuil roulant : A* multicritère
@@ -77,7 +77,7 @@ Le plus court chemin n'est pas le meilleur pour une personne en fauteuil roulant
 - **Extensions** : profils d'utilisateurs, données manquantes traitées de façon pessimiste, heuristiques admissibles multi-critères.
 - **Faisabilité** : données ouvertes, attributs OSM parfois incomplets à documenter. Plan B : deux critères seulement.
 
-**CoursIA** : [Search-03-Informed](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part1-Foundations/Search-03-Informed.ipynb) · [Search-02b-NetworkX](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part1-Foundations/Search-02b-NetworkX.ipynb) · [Search-03d-WeightedAstar](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part1-Foundations/Search-03d-WeightedAstar.ipynb)
+**CoursIA** : [Search-03-Informed-Python](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part1-Foundations/Search-03-Informed-Python.ipynb) · [Search-02b-NetworkX-Python](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part1-Foundations/Search-02b-NetworkX-Python.ipynb) · [Search-03d-WeightedAstar-Python](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part1-Foundations/Search-03d-WeightedAstar-Python.ipynb)
 **Références** : Mandow & Pérez de la Cruz, *Multiobjective A* search with consistent heuristics*, JACM, 2010 · [OSMnx](https://osmnx.readthedocs.io/).
 
 ### A4 — Parcours de soins par planification hiérarchique (HTN)
@@ -89,7 +89,7 @@ Un parcours de soins (par exemple après un AVC ou pour une prothèse de hanche)
 - **Extensions** : contraintes de ressources, replanification après un événement, vérification que chaque plan respecte des règles de sécurité.
 - **Faisabilité** : modèle de taille contrôlée. Plan B : planificateur HTN écrit à la main en Python sur un parcours simplifié.
 
-**CoursIA** : [Planners-9-HTN](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/Planners/03-Advanced/Planners-9-HTN.ipynb) · [Planners-6-Domains](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/Planners/02-Classical/Planners-6-Domains.ipynb)
+**CoursIA** : [Planners-09-HTN-Python](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/Planners/03-Advanced/Planners-09-HTN-Python.ipynb) · [Planners-06-Domains-Python](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/Planners/02-Classical/Planners-06-Domains-Python.ipynb)
 **Références** : Nau et al., *SHOP2: An HTN Planning System*, JAIR, 2003 · Ghallab, Nau & Traverso, *Automated Planning and Acting*, 2016 (bibliothèque du cours).
 
 ---
@@ -105,7 +105,7 @@ Un traitement de radiothérapie comprend souvent 20 à 35 séances quotidiennes 
 - **Extensions** : horizon glissant avec arrivées en ligne, panne de machine, préférences horaires des patients.
 - **Faisabilité** : OR-Tools est suffisant. **Différenciation** : la planification de blocs opératoires et de plannings du personnel a déjà été traitée ; ici, le verrou est la **contrainte de séries de séances consécutives** sur des machines compatibles. Plan B : une seule machine.
 
-**CoursIA** : [CSP-4-Scheduling](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part2-CSP/CSP-4-Scheduling.ipynb) · [App-4-JobShopScheduling](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Applications/CSP/App-4-JobShopScheduling.ipynb) · [Planners-7-OR-Tools](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/Planners/03-Advanced/Planners-7-OR-Tools.ipynb)
+**CoursIA** : [CSP-04-Scheduling-Python](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part2-CSP/CSP-04-Scheduling-Python.ipynb) · [App-04-JobShopScheduling-Python](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part3-Cas-pratiques/App-04-JobShopScheduling-Python.ipynb) · [Planners-07-OR-Tools-Python](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/Planners/03-Advanced/Planners-07-OR-Tools-Python.ipynb)
 **Références** : Vieira et al., *Operations research for resource planning and -use in radiotherapy: a literature review*, BMC Med. Inform. Decis. Mak., 2016.
 
 ### B2 — Logistique du don du sang : collectes et péremption
@@ -117,7 +117,7 @@ Les globules rouges se conservent 42 jours, les plaquettes 7 jours, et les group
 - **Extensions** : placement des collectes mobiles sur une carte, demande stochastique (scénarios), plaquettes à durée de vie courte.
 - **Faisabilité** : données agrégées publiques (EFS, distributions des groupes) et demande synthétique. Plan B : un seul produit sanguin.
 
-**CoursIA** : [CSP-5-Optimization](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part2-CSP/CSP-5-Optimization.ipynb) · [Search-09-LinearProgramming](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part1-Foundations/Search-09-LinearProgramming.ipynb)
+**CoursIA** : [CSP-05-Optimization-Python](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part2-CSP/CSP-05-Optimization-Python.ipynb) · [Search-09-LinearProgramming-Python](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part1-Foundations/Search-09-LinearProgramming-Python.ipynb)
 **Références** : Osorio, Brailsford & Smith, *A structured review of quantitative models in the blood supply chain*, Int. J. Prod. Res., 2015.
 
 ### B3 — Dépistage groupé : concevoir les pools de tests
@@ -141,7 +141,7 @@ Chaque jour, des patients arrivent, partent ou changent de service ; certains do
 - **Extensions** : horizon glissant jour après jour, recherche locale à grand voisinage (LNS), coût des transferts pour le personnel.
 - **Faisabilité** : benchmark public de Demeester et al. disponible. Plan B : un seul service, un seul jour.
 
-**CoursIA** : [CSP-3-Advanced](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part2-CSP/CSP-3-Advanced.ipynb) · [CSP-5-Optimization](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part2-CSP/CSP-5-Optimization.ipynb)
+**CoursIA** : [CSP-03-Advanced-Python](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part2-CSP/CSP-03-Advanced-Python.ipynb) · [CSP-05-Optimization-Python](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part2-CSP/CSP-05-Optimization-Python.ipynb)
 **Références** : Demeester et al., *A hybrid tabu search algorithm for automatically assigning patients to beds*, Artif. Intell. Med., 2010.
 
 ### B5 — Qui tester en priorité ? Optimisation sur un graphe de contacts
@@ -153,7 +153,7 @@ Avec un nombre limité de tests ou de vaccins, quels individus cibler sur un ré
 - **Extensions** : budget différencié (tests, isolements), graphe temporel, garanties du glouton sous-modulaire.
 - **Faisabilité** : jeux SocioPatterns librement téléchargeables. **Différenciation** : une simulation épidémique multi-agents a déjà été réalisée ; ici, la simulation n'est qu'un **outil d'évaluation**, le verrou est l'**optimisation combinatoire** du choix des cibles. Plan B : heuristiques de centralité seules.
 
-**CoursIA** : [Search-09-LinearProgramming](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part1-Foundations/Search-09-LinearProgramming.ipynb) · [Search-04-LocalSearch](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part1-Foundations/Search-04-LocalSearch.ipynb)
+**CoursIA** : [Search-09-LinearProgramming-Python](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part1-Foundations/Search-09-LinearProgramming-Python.ipynb) · [Search-04-LocalSearch-Python](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part1-Foundations/Search-04-LocalSearch-Python.ipynb)
 **Références** : [SocioPatterns](http://www.sociopatterns.org/datasets/) · Kempe, Kleinberg & Tardos, *Maximizing the spread of influence through a social network*, KDD, 2003.
 
 ---
@@ -169,7 +169,7 @@ Lors d'un arrêt cardiaque, chaque minute sans défibrillation réduit fortement
 - **Extensions** : horaires d'accessibilité des bâtiments, distance réelle sur le réseau piéton, multi-objectif coût/couverture.
 - **Faisabilité** : toutes les données sont ouvertes (data.gouv.fr). Plan B : distances à vol d'oiseau.
 
-**CoursIA** : [Search-05-GeneticAlgorithms](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part1-Foundations/Search-05-GeneticAlgorithms.ipynb) · [Search-11-Metaheuristics](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part1-Foundations/Search-11-Metaheuristics.ipynb)
+**CoursIA** : [Search-05-GeneticAlgorithms-Python](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part1-Foundations/Search-05-GeneticAlgorithms-Python.ipynb) · [Search-11-Metaheuristics-Python](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part1-Foundations/Search-11-Metaheuristics-Python.ipynb)
 **Références** : [Géo'DAE](https://www.data.gouv.fr/fr/datasets/geo-dae-base-nationale-des-defibrillateurs/) · Church & ReVelle, *The maximal covering location problem*, Papers of the Regional Science Association, 1974.
 
 ### C2 — Optimisation multi-objectif des faisceaux en radiothérapie
@@ -181,7 +181,7 @@ Un plan de radiothérapie doit délivrer une forte dose à la tumeur tout en ép
 - **Extensions** : contraintes dures de dose maximale, plus de deux objectifs, recherche locale hybride.
 - **Faisabilité** : modèle de dose volontairement simplifié et documenté comme tel. **Différenciation** : sujet distinct de B1 (planification des séances) et des protocoles de chimiothérapie de CoursIA ; ici, le verrou est l'**optimisation multi-objectif continue et combinatoire**. Plan B : angles fixes, optimisation des poids seulement.
 
-**CoursIA** : [Search-11b-Metaheuristiques-Deep](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part1-Foundations/Search-11b-Metaheuristiques-Deep.ipynb) · [MGS-05-CompoundMetaheuristics](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part4-Metaheuristics/MGS-05-CompoundMetaheuristics.ipynb)
+**CoursIA** : [Search-11b-Metaheuristiques-Deep-CSharp](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part1-Foundations/Search-11b-Metaheuristiques-Deep-CSharp.ipynb) · [MGS-05-CompoundMetaheuristics-CSharp](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part4-Metaheuristics/MGS-05-CompoundMetaheuristics-CSharp.ipynb)
 **Références** : Deb et al., *A fast and elitist multiobjective genetic algorithm: NSGA-II*, IEEE TEC, 2002 · Ehrgott, Güler, Hamacher & Shao, *Mathematical optimization in intensity modulated radiation therapy*, Annals of OR, 2010.
 
 ### C3 — Conception évolutionnaire de molécules candidates
@@ -193,7 +193,7 @@ Explorer l'espace chimique pour trouver des molécules ressemblant à des médic
 - **Extensions** : contrainte de similarité à une molécule de départ, multi-objectif avec front de Pareto, filtres de toxicité.
 - **Faisabilité** : RDKit et `selfies` s'installent par pip, calcul léger. Plan B : un seul objectif (QED).
 
-**CoursIA** : [Search-05-GeneticAlgorithms](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part1-Foundations/Search-05-GeneticAlgorithms.ipynb) · [MGS-01-Introduction](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part4-Metaheuristics/MGS-01-Introduction.ipynb)
+**CoursIA** : [Search-05-GeneticAlgorithms-Python](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part1-Foundations/Search-05-GeneticAlgorithms-Python.ipynb) · [MGS-01-Introduction-CSharp](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part4-Metaheuristics/MGS-01-Introduction-CSharp.ipynb)
 **Références** : Krenn et al., *Self-referencing embedded strings (SELFIES)*, Mach. Learn.: Sci. Technol., 2020 · Brown et al., *GuacaMol: Benchmarking Models for De Novo Molecular Design*, J. Chem. Inf. Model., 2019.
 
 ### C4 — Calibrer un modèle pharmacocinétique sans gradient
@@ -205,7 +205,7 @@ La concentration d'un médicament dans le sang suit un modèle à compartiments 
 - **Extensions** : population de patients, schéma posologique optimisé une fois le modèle calibré, bruit de mesure réaliste.
 - **Faisabilité** : calcul léger. Plan B : un compartiment seulement.
 
-**CoursIA** : [Search-11-Metaheuristics](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part1-Foundations/Search-11-Metaheuristics.ipynb) · [Search-11c-Empirical-Algorithm-Selection](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part1-Foundations/Search-11c-Empirical-Algorithm-Selection.ipynb)
+**CoursIA** : [Search-11-Metaheuristics-Python](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part1-Foundations/Search-11-Metaheuristics-Python.ipynb) · [Search-11c-Empirical-Algorithm-Selection-Python](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part1-Foundations/Search-11c-Empirical-Algorithm-Selection-Python.ipynb)
 **Références** : Hansen, *The CMA Evolution Strategy: A Tutorial*, arXiv:1604.00772 · Gabrielsson & Weiner, *Pharmacokinetic and Pharmacodynamic Data Analysis*, 2016.
 
 ---
@@ -233,7 +233,7 @@ Les pompes à perfusion ont été à l'origine d'incidents graves liés à leur 
 - **Extensions** : automates temporisés avec UPPAAL, erreurs de saisie de l'opérateur, induction pour des preuves non bornées.
 - **Faisabilité** : s'inspirer du *Generic Infusion Pump* de la FDA, publié dans la littérature. Plan B : vérification exhaustive de l'espace d'états fini en Python.
 
-**CoursIA** : [Z3-05-Quantifiers-Proofs](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/SMT/Z3-API/Z3-05-Quantifiers-Proofs-Python.ipynb) · [Search-10-SymbolicAutomata](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part1-Foundations/Search-10-SymbolicAutomata.ipynb)
+**CoursIA** : [Z3-05-Quantifiers-Proofs](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/SMT/Z3-API/Z3-05-Quantifiers-Proofs-Python.ipynb) · [Search-10-SymbolicAutomata-Python](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part1-Foundations/Search-10-SymbolicAutomata-Python.ipynb)
 **Références** : Arney et al., *Generic Infusion Pump Hazard Analysis and Safety Requirements*, University of Pennsylvania, 2009 · Clarke, Grumberg & Peled, *Model Checking*, MIT Press.
 
 ### D3 — Attracteurs des réseaux de régulation génétique booléens
@@ -261,7 +261,7 @@ Une maladie rare se reconnaît à une combinaison de signes, rarement tous prés
 - **Extensions** : raisonnement OWL sur la hiérarchie, signes absents, question suivante la plus discriminante.
 - **Faisabilité** : ontologies téléchargeables librement (`pronto`, `owlready2`). **Différenciation** : les systèmes experts à règles (épaule, diabète) ont déjà été réalisés ; ici, le verrou est le **raisonnement sur une ontologie de grande taille** et la similarité sémantique. Plan B : un sous-domaine de quelques centaines de maladies.
 
-**CoursIA** : [SW-7b-Python-OWL](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/SemanticWeb/SW-7b-Python-OWL.ipynb) · [SW-13-Python-Reasoners](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/SemanticWeb/SW-13-Python-Reasoners.ipynb)
+**CoursIA** : [SW-07-OWL-Python](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/SemanticWeb/SW-07-OWL-Python.ipynb) · [SW-13-Reasoners-Python](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/SemanticWeb/SW-13-Reasoners-Python.ipynb)
 **Références** : [Human Phenotype Ontology](https://hpo.jax.org/) · Köhler et al., *Clinical diagnostics in human genetics with semantic similarity searches in ontologies*, AJHG, 2009.
 
 ### E2 — Valider des données cliniques FHIR avec SHACL
@@ -273,7 +273,7 @@ Les dossiers patients s'échangent au format FHIR, mais une donnée syntaxiqueme
 - **Extensions** : règles SHACL-SPARQL avancées, correction suggérée, lien vers les terminologies (SNOMED CT, LOINC).
 - **Faisabilité** : Synthea et `pyshacl` sont libres. Plan B : quelques types de ressources seulement (Patient, Observation, MedicationRequest).
 
-**CoursIA** : [SW-8-Python-SHACL](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/SemanticWeb/SW-8-Python-SHACL.ipynb) · [SW-9-Python-JSONLD](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/SemanticWeb/SW-9-Python-JSONLD.ipynb)
+**CoursIA** : [SW-08-SHACL-Python](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/SemanticWeb/SW-08-SHACL-Python.ipynb) · [SW-09-JSONLD-Python](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/SemanticWeb/SW-09-JSONLD-Python.ipynb)
 **Références** : [FHIR RDF](https://www.hl7.org/fhir/rdf.html) · [Synthea](https://synthetichealth.github.io/synthea/) · [pySHACL](https://github.com/RDFLib/pySHACL).
 
 ### E3 — Éligibilité aux essais cliniques : graphe de connaissances et SPARQL
@@ -285,7 +285,7 @@ Les critères d'inclusion et d'exclusion des essais cliniques sont écrits en te
 - **Extensions** : extraction assistée par LLM vérifiée par le graphe, raisonnement sur les hiérarchies de diagnostics, explication des exclusions.
 - **Faisabilité** : API publique et gratuite. Plan B : formalisation manuelle de 20 à 30 essais.
 
-**CoursIA** : [SW-4b-Python-SPARQL](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/SemanticWeb/SW-4b-Python-SPARQL.ipynb) · [SW-11-Python-KnowledgeGraphs](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/SemanticWeb/SW-11-Python-KnowledgeGraphs.ipynb)
+**CoursIA** : [SW-04-SPARQL-Python](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/SemanticWeb/SW-04-SPARQL-Python.ipynb) · [SW-11-KnowledgeGraphs-Python](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/SemanticWeb/SW-11-KnowledgeGraphs-Python.ipynb)
 **Références** : [ClinicalTrials.gov API](https://clinicaltrials.gov/data-api/api) · Weng et al., *Formal representation of eligibility criteria: a literature review*, J. Biomed. Inform., 2010.
 
 ---
@@ -301,7 +301,7 @@ Les recommandations de bonne pratique sont des textes longs, parfois ambigus ou 
 - **Extensions** : boucle de correction (le solveur renvoie un contre-exemple au LLM), comparaison de deux versions d'une recommandation.
 - **Faisabilité** : périmètre d'une seule recommandation. **Différenciation** : la génération validée par CSP et la comparaison LLM/solveur ont été explorées ailleurs ; ici, le verrou est la **vérification de cohérence d'un texte normatif médical**. Plan B : formalisation manuelle et vérification seule.
 
-**CoursIA** : [Z3-13b-UnsatCores-MUS](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/SMT/Z3-API/Z3-13b-UnsatCores-MUS-Python.ipynb) · [Planners-10-LLM-Planning](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/Planners/04-NeuroSymbolic/Planners-10-LLM-Planning.ipynb)
+**CoursIA** : [Z3-13b-UnsatCores-MUS](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/SMT/Z3-API/Z3-13b-UnsatCores-MUS-Python.ipynb) · [Planners-10-LLM-Planning-Python](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/Planners/04-NeuroSymbolic/Planners-10-LLM-Planning-Python.ipynb)
 **Références** : Peleg, *Computer-interpretable clinical guidelines: A methodological review*, J. Biomed. Inform., 2013 · [Recommandations HAS](https://www.has-sante.fr/).
 
 ### F2 — Argumentation à valeurs pour la décision médicale partagée
@@ -313,5 +313,5 @@ Lors d'une décision médicale partagée, les arguments pour et contre un traite
 - **Extensions** : élicitation des valeurs par questionnaire, sémantiques graduelles, dialogue entre médecin et patient.
 - **Faisabilité** : modèle de petite taille. **Différenciation** : les sémantiques de Dung, la détection de sophismes et la génération de contre-arguments ont déjà été traitées ; ici, le verrou est l'**argumentation à valeurs** appliquée aux préférences du patient. Plan B : cadre de Dung avec préférences codées à la main.
 
-**CoursIA** : [Argumentation-03b-Value-Based-AF](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/Argument_Analysis/Argumentation-03b-Value-Based-AF-Python.ipynb) · [Argumentation-03-Dung-AF-Semantics](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/Argument_Analysis/Argumentation-03-Dung-AF-Semantics-Python.ipynb) · [Tweety-01-Setup](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/Tweety/Tweety-01-Setup-Python.ipynb)
+**CoursIA** : [Argumentation-03b-Value-Based-AF](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/ArgumentAnalysis/Argumentation-03b-Value-Based-AF-Python.ipynb) · [Argumentation-03-Dung-AF-Semantics](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/ArgumentAnalysis/Argumentation-03-Dung-AF-Semantics-Python.ipynb) · [Tweety-01-Setup](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/Tweety/Tweety-01-Setup-Python.ipynb)
 **Références** : Bench-Capon, *Persuasion in Practical Argument Using Value-based Argumentation Frameworks*, J. Logic Comput., 2003 · Elwyn et al., *Shared decision making: a model for clinical practice*, J. Gen. Intern. Med., 2012.
