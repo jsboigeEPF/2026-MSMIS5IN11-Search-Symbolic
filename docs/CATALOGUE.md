@@ -77,7 +77,7 @@ Le plus court chemin n'est pas le meilleur pour une personne en fauteuil roulant
 - **Extensions** : profils d'utilisateurs, données manquantes traitées de façon pessimiste, heuristiques admissibles multi-critères.
 - **Faisabilité** : données ouvertes, attributs OSM parfois incomplets à documenter. Plan B : deux critères seulement.
 
-**CoursIA** : [Search-03-Informed-Python](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part1-Foundations/Search-03-Informed-Python.ipynb) · [Search-02b-NetworkX-Python](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part1-Foundations/Search-02b-NetworkX-Python.ipynb) · [Search-03d-WeightedAstar-Python](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part1-Foundations/Search-03d-WeightedAstar-Python.ipynb)
+**CoursIA** : [Search-03-Informed-Python](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part1-Foundations/Search-03-Informed-Python.ipynb) · [Search-02b-NetworkX-Python](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part1-Foundations/Search-02b-NetworkX-Python.ipynb) · [Search-03d-WeightedAstar-Python](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part1-Foundations/InformedSearch/Search-03d-WeightedAstar-Python.ipynb)
 **Références** : Mandow & Pérez de la Cruz, *Multiobjective A* search with consistent heuristics*, JACM, 2010 · [OSMnx](https://osmnx.readthedocs.io/).
 
 ### A4 — Parcours de soins par planification hiérarchique (HTN)
