@@ -129,7 +129,7 @@ Mélanger plusieurs prélèvements dans un même test économise des réactifs, 
 - **Extensions** : tests imparfaits (sensibilité/spécificité), plans adaptatifs à plusieurs étapes, contraintes de laboratoire (taille maximale des pools).
 - **Faisabilité** : simulation pure. Plan B : comparaison analytique Dorfman/matriciel et décodeur simple.
 
-**CoursIA** : [Z3-01-Introduction-Python](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/SMT/Z3-API/Z3-01-Introduction-Python.ipynb) · [Frontieres-05-CoveringArrays-Guarantee-Audit](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part5-Frontieres/Frontieres-05-CoveringArrays-Guarantee-Audit-Python.ipynb)
+**CoursIA** : [Z3-01-Introduction-Python](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/SolveursSMT/Z3/Z3-01-Introduction-Python.ipynb) · [Frontieres-05-CoveringArrays-Guarantee-Audit](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part5-Frontieres/Frontieres-05-CoveringArrays-Guarantee-Audit-Python.ipynb)
 **Références** : Dorfman, *The detection of defective members of large populations*, Ann. Math. Stat., 1943 · Aldridge, Johnson & Scarlett, *Group Testing: An Information Theory Perspective*, 2019.
 
 ### B4 — Gestion des lits et isolement infectieux
@@ -221,7 +221,7 @@ Un patient âgé prend dix médicaments ; certains interagissent, d'autres sont 
 - **Extensions** : substitutions thérapeutiques, posologies et fonction rénale (arithmétique), énumération de toutes les corrections minimales.
 - **Faisabilité** : périmètre volontairement réduit (une vingtaine de médicaments). **Différenciation** : les systèmes experts à règles et la vérification de prescriptions du cas OncoPlan de CoursIA existent ; ici, le verrou est la **correction minimale et l'explication par MUS/MaxSAT**. Plan B : explication par noyaux UNSAT non minimaux.
 
-**CoursIA** : [Z3-13-UnsatCores](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/SMT/Z3-API/Z3-13-UnsatCores-Python.ipynb) · [Z3-13b-UnsatCores-MUS](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/SMT/Z3-API/Z3-13b-UnsatCores-MUS-Python.ipynb) · [Z3-06-Advanced-Optimization](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/SMT/Z3-API/Z3-06-Advanced-Optimization-Python.ipynb)
+**CoursIA** : [Z3-13-UnsatCores](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/SolveursSMT/Z3/Z3-13-UnsatCores-Python.ipynb) · [Z3-13b-UnsatCores-MUS](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/SolveursSMT/Z3/Z3-13b-UnsatCores-MUS-Python.ipynb) · [Z3-06-Advanced-Optimization](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/SolveursSMT/Z3/Z3-06-Advanced-Optimization-Python.ipynb)
 **Références** : [Thésaurus des interactions médicamenteuses (ANSM)](https://ansm.sante.fr/documents/reference/thesaurus-des-interactions-medicamenteuses-1) · Liffiton & Sakallah, *Algorithms for computing minimal unsatisfiable subsets of constraints*, JAR, 2008.
 
 ### D2 — Vérification formelle d'une pompe à perfusion
@@ -233,7 +233,7 @@ Les pompes à perfusion ont été à l'origine d'incidents graves liés à leur 
 - **Extensions** : automates temporisés avec UPPAAL, erreurs de saisie de l'opérateur, induction pour des preuves non bornées.
 - **Faisabilité** : s'inspirer du *Generic Infusion Pump* de la FDA, publié dans la littérature. Plan B : vérification exhaustive de l'espace d'états fini en Python.
 
-**CoursIA** : [Z3-05-Quantifiers-Proofs](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/SMT/Z3-API/Z3-05-Quantifiers-Proofs-Python.ipynb) · [Search-10-SymbolicAutomata-Python](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part1-Foundations/Search-10-SymbolicAutomata-Python.ipynb)
+**CoursIA** : [Z3-05-Quantifiers-Proofs](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/SolveursSMT/Z3/Z3-05-Quantifiers-Proofs-Python.ipynb) · [Search-10-SymbolicAutomata-Python](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part1-Foundations/Search-10-SymbolicAutomata-Python.ipynb)
 **Références** : Arney et al., *Generic Infusion Pump Hazard Analysis and Safety Requirements*, University of Pennsylvania, 2009 · Clarke, Grumberg & Peled, *Model Checking*, MIT Press.
 
 ### D3 — Attracteurs des réseaux de régulation génétique booléens
@@ -245,7 +245,7 @@ Dans un réseau booléen, chaque gène est actif ou inactif selon une fonction l
 - **Extensions** : recherche par SAT de la plus petite intervention qui fait atteindre un attracteur cible, mise à jour asynchrone.
 - **Faisabilité** : modèles disponibles sur CellCollective et GINsim. **Différenciation** : la recherche de motifs ADN relevait de l'inférence probabiliste sur séquences ; ici, le verrou est le **raisonnement logique sur la dynamique** d'un réseau. Plan B : points fixes seulement.
 
-**CoursIA** : [Z3-01-Introduction-Python](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/SMT/Z3-API/Z3-01-Introduction-Python.ipynb) · [Z3-03-Tactics-Python](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/SMT/Z3-API/Z3-03-Tactics-Python.ipynb)
+**CoursIA** : [Z3-01-Introduction-Python](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/SolveursSMT/Z3/Z3-01-Introduction-Python.ipynb) · [Z3-03-Tactics-Python](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/SolveursSMT/Z3/Z3-03-Tactics-Python.ipynb)
 **Références** : Dubrova & Teslenko, *A SAT-Based Algorithm for Finding Attractors in Synchronous Boolean Networks*, IEEE/ACM TCBB, 2011 · [CellCollective](https://cellcollective.org/).
 
 ---
@@ -301,7 +301,7 @@ Les recommandations de bonne pratique sont des textes longs, parfois ambigus ou 
 - **Extensions** : boucle de correction (le solveur renvoie un contre-exemple au LLM), comparaison de deux versions d'une recommandation.
 - **Faisabilité** : périmètre d'une seule recommandation. **Différenciation** : la génération validée par CSP et la comparaison LLM/solveur ont été explorées ailleurs ; ici, le verrou est la **vérification de cohérence d'un texte normatif médical**. Plan B : formalisation manuelle et vérification seule.
 
-**CoursIA** : [Z3-13b-UnsatCores-MUS](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/SMT/Z3-API/Z3-13b-UnsatCores-MUS-Python.ipynb) · [Planners-10-LLM-Planning-Python](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/Planners/04-NeuroSymbolic/Planners-10-LLM-Planning-Python.ipynb)
+**CoursIA** : [Z3-13b-UnsatCores-MUS](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/SolveursSMT/Z3/Z3-13b-UnsatCores-MUS-Python.ipynb) · [Planners-10-LLM-Planning-Python](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/Planners/04-NeuroSymbolic/Planners-10-LLM-Planning-Python.ipynb)
 **Références** : Peleg, *Computer-interpretable clinical guidelines: A methodological review*, J. Biomed. Inform., 2013 · [Recommandations HAS](https://www.has-sante.fr/).
 
 ### F2 — Argumentation à valeurs pour la décision médicale partagée
